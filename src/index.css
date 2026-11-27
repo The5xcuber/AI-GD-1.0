@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Pusab';
+  src: url('https://raw.githubusercontent.com/itsoutchy-projects/Geometry-Dash-Website/main/PUSAB___.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-pusab: 'Pusab', 'Impact', 'Arial Black', sans-serif;
+  --font-aller: 'Trebuchet MS', 'Gill Sans', 'Segoe UI', sans-serif;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: var(--font-aller);
+  background-color: #000000;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.font-pusab {
+  font-family: var(--font-pusab);
+  letter-spacing: 0.02em;
+}
+
+.font-aller {
+  font-family: var(--font-aller);
+}
+
+/* Authentic Geometry Dash 1.0 Pusab text with thick black outline & hard drop shadow */
+.gd-text {
+  font-family: var(--font-pusab);
+  color: #ffffff;
+  -webkit-text-stroke: 2px #000000;
+  paint-order: stroke fill;
+  text-shadow:
+    -2px -2px 0 #000,
+     2px -2px 0 #000,
+    -2px  2px 0 #000,
+     2px  2px 0 #000,
+     0px  4px 0 rgba(0, 0, 0, 0.85);
+}
+
+.gd-text-lg {
+  font-family: var(--font-pusab);
+  color: #ffffff;
+  -webkit-text-stroke: 3.5px #000000;
+  paint-order: stroke fill;
+  text-shadow:
+    -3px -3px 0 #000,
+     3px -3px 0 #000,
+    -3px  3px 0 #000,
+     3px  3px 0 #000,
+     0px  5px 0 rgba(0, 0, 0, 0.9);
+}
+
+.gd-text-sm {
+  font-family: var(--font-pusab);
+  color: #ffffff;
+  -webkit-text-stroke: 1.5px #000000;
+  paint-order: stroke fill;
+  text-shadow:
+    -1.5px -1.5px 0 #000,
+     1.5px -1.5px 0 #000,
+    -1.5px  1.5px 0 #000,
+     1.5px  1.5px 0 #000,
+     0px    2.5px 0 rgba(0, 0, 0, 0.85);
+}
+
+/* Authentic GD 1.0 gold-green gradient title lettering */
+.gd-logo-text {
+  font-family: var(--font-pusab);
+  background: linear-gradient(180deg, #fff87a 0%, #c8ff33 38%, #65e81c 70%, #2ab50e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter:
+    drop-shadow(0 -2.5px 0 #000)
+    drop-shadow(0  2.5px 0 #000)
+    drop-shadow(-2.5px 0 0 #000)
+    drop-shadow( 2.5px 0 0 #000)
+    drop-shadow(-2px -2px 0 #000)
+    drop-shadow( 2px -2px 0 #000)
+    drop-shadow(-2px  2px 0 #000)
+    drop-shadow( 2px  2px 0 #000)
+    drop-shadow( 0px  6px 0 rgba(0, 0, 0, 0.72));
+}
+
+/* Glossy GD 1.0 Beveled Button Base */
+.gd-btn {
+  position: relative;
+  border: 3.5px solid #000000;
+  box-shadow:
+    inset 0 4px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -5px 0 rgba(0, 0, 0, 0.35),
+    0 5px 0 rgba(0, 0, 0, 0.55);
+  transition: transform 0.08s cubic-bezier(0.16, 1, 0.3, 1), filter 0.1s ease;
+  cursor: pointer;
+}
+
+.gd-btn::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 8%;
+  right: 8%;
+  height: 36%;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0.04) 100%);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.gd-btn:hover {
+  transform: scale(1.06);
+  filter: brightness(1.06);
+}
+
+.gd-btn:active {
+  transform: scale(0.93);
+  filter: brightness(0.95);
+}
+
+.gd-btn:focus-visible {
+  outline: 3px solid #ffe83b;
+  outline-offset: 2px;
+}
+
+.gd-btn-green {
+  background: linear-gradient(180deg, #9dff2e 0%, #52d111 52%, #2c9e07 100%);
+}
+
+.gd-btn-blue {
+  background: linear-gradient(180deg, #56d6ff 0%, #1d8fe8 52%, #0c58b3 100%);
+}
+
+.gd-btn-yellow {
+  background: linear-gradient(180deg, #fff05a 0%, #f5b90a 52%, #cc7b00 100%);
+}
+
+.gd-btn-pink {
+  background: linear-gradient(180deg, #ff70df 0%, #d926b8 52%, #990f84 100%);
+}
+
+.gd-btn-red {
+  background: linear-gradient(180deg, #ff6b6b 0%, #e02222 52%, #9e0b0b 100%);
+}
+
+/* Classic GD 1.0 Wooden/Brown/Slate Panel Frame */
+.gd-panel {
+  background: linear-gradient(180deg, #995533 0%, #7d4123 50%, #5e2e16 100%);
+  border: 4px solid #000000;
+  box-shadow:
+    inset 0 3px 0 rgba(255, 215, 175, 0.45),
+    inset 0 -4px 0 rgba(0, 0, 0, 0.45),
+    0 12px 32px rgba(0, 0, 0, 0.72);
+}
+
+.gd-panel-inner {
+  background: rgba(25, 13, 8, 0.58);
+  border: 3px solid rgba(0, 0, 0, 0.75);
+  box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.45);
+}
+
+/* Level Select Dark Translucent Card */
+.gd-level-card {
+  background: rgba(0, 0, 0, 0.42);
+  border: 3.5px solid rgba(0, 0, 0, 0.78);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.18),
+    0 10px 28px rgba(0, 0, 0, 0.45);
+}
+
+/* Classic GD 1.0 Progress Bar Track */
+.gd-progress-track {
+  background: rgba(0, 0, 0, 0.65);
+  border: 2.5px solid #000000;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.65);
+  overflow: hidden;
+}
+
+.gd-progress-normal {
+  background: linear-gradient(180deg, #9dff38 0%, #44d40e 55%, #249e05 100%);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.55);
+}
+
+.gd-progress-practice {
+  background: linear-gradient(180deg, #5bf7ff 0%, #0ec8e8 55%, #0684b3 100%);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.55);
+}

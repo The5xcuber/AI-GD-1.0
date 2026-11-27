@@ -1,0 +1,6 @@
+{
+  "name": "Geometry Dash 1.0",
+  "description": "A faithful 1:1 2D recreation of Geometry Dash Update 1.0 (August 2013) featuring authentic physics, all 7 official levels, the 13-cube Icon Kit, Practice Mode, and the 1.0 Level Editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
